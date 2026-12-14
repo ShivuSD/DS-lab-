@@ -52,5 +52,6 @@ int main(void) {
         if (ht[i].key) printf("%02d       %d  %s\n", i, ht[i].key, ht[i].name);
         else printf("%02d       ----\n", i);
     }
+    printf("\nShivaprasad SD | USN: 1BM26CS493\n");
     return 0;
 }
