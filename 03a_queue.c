@@ -36,6 +36,7 @@ int main(void) {
             case 1: printf("Value: "); insert(readInt()); break;
             case 2: delete(); break;
             case 3: display(); break;
+            printf("\nShivaprasad SD | USN: 1BM26CS493\n");
             case 4: return 0;
             default: printf("Invalid choice\n");
         }
