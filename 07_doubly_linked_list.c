@@ -79,6 +79,7 @@ int main(void) {
                 break;
             case 3: printf("Value: "); deleteValue(readInt()); break;
             case 4: display(); break;
+            printf("\nShivaprasad SD | USN: 1BM26CS493\n");
             case 5: return 0;
             default: printf("Invalid choice\n");
         }
