@@ -75,6 +75,7 @@ int main(void) {
             case 3: printf("Element: "); deleteValue(&head, readInt()); break;
             case 4: deleteLast(&head); break;
             case 5: display(head); break;
+            printf("\nShivaprasad SD | USN: 1BM26CS493\n");
             case 6: return 0;
             default: printf("Invalid choice\n");
         }
