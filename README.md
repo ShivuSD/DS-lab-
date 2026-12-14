@@ -1,13 +1,16 @@
 # Data Structures Lab (26CS3IPDST)
 
-Semester 3 lab programs in C.
+Semester 3 laboratory programs implemented in C.
 
-Each file is a separate program. Compile and run one like this:
-
-    gcc 01_stack.c -o prog
-    ./prog        (Windows: prog.exe)
-
-In CodeBlocks or Dev C++, open a single file and press Build and Run.
-In Visual Studio, add `#define _CRT_SECURE_NO_WARNINGS` as the first line if it rejects `scanf`.
-
-Array stack and queues use size 5 (change `MAX`) so overflow is easy to show.
+| Program | Topic |
+|---|---|
+| 01 | Stack using array |
+| 02 | Infix to postfix conversion |
+| 03a, 03b | Linear queue and circular queue |
+| 04 | Singly linked list: insertion |
+| 05 | Singly linked list: deletion |
+| 06a, 06b | Sort, reverse, concatenate; stack and queue using linked list |
+| 07 | Doubly linked list |
+| 08 | Binary search tree and traversals |
+| 09a, 09b | Graph traversal (BFS) and connectivity check (DFS) |
+| 10 | Hashing with linear probing |
