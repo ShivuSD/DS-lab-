@@ -41,5 +41,6 @@ int main(void) {
     if (scanf("%99s", infix) != 1) return 0;
     convert(infix, postfix);
     printf("Postfix: %s\n", postfix);
+    printf("\nShivaprasad SD | USN: 1BM26CS493\n");
     return 0;
 }
