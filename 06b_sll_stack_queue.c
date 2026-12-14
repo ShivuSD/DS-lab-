@@ -66,6 +66,7 @@ int main(void) {
             case 4: printf("Value: "); insertEnd(&queue, readInt()); break;
             case 5: removeFront(&queue, "Queue empty"); break;
             case 6: display(queue); break;
+            printf("\nShivaprasad SD | USN: 1BM26CS493\n");
             case 7: return 0;
             default: printf("Invalid choice\n");
         }
