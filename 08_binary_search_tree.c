@@ -65,6 +65,7 @@ int main(void) {
                 if (root == NULL) printf("Tree is empty\n");
                 else show(root, 0);
                 break;
+            printf("\nShivaprasad SD | USN: 1BM26CS493\n");
             case 4: return 0;
             default: printf("Invalid choice\n");
         }
